@@ -3,37 +3,89 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Norynthe.Score | Public AI Model Trust Signal</title>
+  <title>Norynthe.Score | Independent AI Assurance Signal Preview</title>
   <meta
     name="description"
-    content="Norynthe.Score is a public AI model trust signal backed by independent evaluation records, trust bands, benchmark evidence, and deeper assessment data access."
+    content="See how Norynthe.Score is designed to turn governed independent AI assurance evidence into a public trust signal with benchmark context and limitations."
   >
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#E9EDF2">
-  <meta property="og:title" content="Norynthe.Score">
+  <meta property="og:title" content="Norynthe.Score | Independent AI Assurance Signal Preview">
   <meta
     property="og:description"
-    content="A public AI model trust signal backed by independent evaluation records, trust bands, benchmark evidence, and deeper assessment data."
+    content="A product preview of the public trust signal Norynthe's outside-in AI assurance system is designed to produce."
   >
   <meta property="og:url" content="https://reports.norynthe.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Norynthe.">
-  <meta property="og:image" content="https://www.norynthe.com/norynthe-social-card.png">
-  <meta property="og:image:secure_url" content="https://www.norynthe.com/norynthe-social-card.png">
+  <meta property="og:image" content="https://norynthe.com/norynthe-social-card.png">
+  <meta property="og:image:secure_url" content="https://norynthe.com/norynthe-social-card.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Norynthe.Score public AI model trust signal">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Norynthe.Score | Public AI Model Trust Signal">
+  <meta name="twitter:title" content="Norynthe.Score | Independent AI Assurance Signal Preview">
   <meta
     name="twitter:description"
-    content="A public AI model trust signal backed by independent evaluation records, trust bands, benchmark evidence, and deeper assessment data."
+    content="A product preview of the public trust signal Norynthe's outside-in AI assurance system is designed to produce."
   >
-  <meta name="twitter:image" content="https://www.norynthe.com/norynthe-social-card.png">
+  <meta name="twitter:image" content="https://norynthe.com/norynthe-social-card.png">
   <meta name="twitter:image:alt" content="Norynthe.Score public AI model trust signal">
   <link rel="canonical" href="https://reports.norynthe.com/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://norynthe.com/#organization",
+          "name": "Norynthe",
+          "url": "https://norynthe.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://reports.norynthe.com/Norynthe_master.png"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://reports.norynthe.com/#website",
+          "url": "https://reports.norynthe.com/",
+          "name": "Norynthe.Score",
+          "publisher": {
+            "@id": "https://norynthe.com/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://reports.norynthe.com/#webpage",
+          "url": "https://reports.norynthe.com/",
+          "name": "Norynthe.Score | Independent AI Assurance Signal Preview",
+          "description": "A product preview showing how Norynthe.Score is designed to communicate governed independent AI assurance evidence as a public trust signal. All scores and rankings shown are illustrative demonstration data, not published assurance results.",
+          "isPartOf": {
+            "@id": "https://reports.norynthe.com/#website"
+          },
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "Independent AI assurance"
+            },
+            {
+              "@type": "Thing",
+              "name": "AI model evaluation"
+            }
+          ],
+          "publisher": {
+            "@id": "https://norynthe.com/#organization"
+          },
+          "dateModified": "2026-07-30",
+          "inLanguage": "en"
+        }
+      ]
+    }
+  </script>
   <script>
     window.NORYNTHE_PULSE_OWNER_MODE_COMMAND = false;
     window.NORYNTHE_PULSE_OWNER_MODE = (function () {
@@ -264,6 +316,50 @@
       background: rgba(255, 255, 255, 0.72);
     }
 
+    .demo-notice {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 14px;
+      align-items: start;
+      margin-top: 18px;
+      padding: 15px 17px;
+      border: 1px solid rgba(122, 48, 48, 0.24);
+      border-left: 4px solid var(--signal);
+      border-radius: 10px;
+      background: rgba(255, 250, 248, 0.82);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .demo-notice::before {
+      content: "Demo";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 28px;
+      padding: 0 9px;
+      border-radius: 999px;
+      background: var(--signal);
+      color: #fff;
+      font-size: 0.58rem;
+      font-weight: 820;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .demo-notice strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.94rem;
+      line-height: 1.25;
+    }
+
+    .demo-notice p {
+      margin: 0.35rem 0 0;
+      color: #4a4546;
+      font-size: 0.83rem;
+      line-height: 1.5;
+    }
+
     .hero {
       display: grid;
       grid-template-columns: minmax(0, 0.98fr) minmax(390px, 0.64fr);
@@ -416,6 +512,11 @@
       z-index: 1;
     }
 
+    .score-card-preview {
+      position: relative;
+      z-index: 1;
+    }
+
     .score-card::before,
     .summary-card::before,
     .board-shell::before,
@@ -472,6 +573,16 @@
       height: 7px;
       border-radius: 999px;
       background: var(--pine);
+    }
+
+    .record-state.demo {
+      border-color: rgba(122, 48, 48, 0.2);
+      background: rgba(122, 48, 48, 0.07);
+      color: var(--signal);
+    }
+
+    .record-state.demo::before {
+      background: var(--signal);
     }
 
     .score-card-main {
@@ -727,6 +838,21 @@
         radial-gradient(circle at top right, rgba(51, 75, 110, 0.08), transparent 36%);
       box-shadow: var(--shadow);
       overflow: hidden;
+    }
+
+    .board-disclaimer {
+      margin: 0 0 14px;
+      padding: 12px 14px;
+      border: 1px solid rgba(122, 48, 48, 0.18);
+      border-radius: 9px;
+      background: rgba(255, 250, 248, 0.78);
+      color: #4a4546;
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+
+    .board-disclaimer strong {
+      color: var(--signal);
     }
 
     .board-toolbar {
@@ -1159,6 +1285,30 @@
       line-height: 1.56;
     }
 
+    .method-card.link-card {
+      display: block;
+      min-height: 176px;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    .method-card.link-card:hover,
+    .method-card.link-card:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(51, 75, 110, 0.24);
+      box-shadow: var(--shadow);
+      outline: none;
+    }
+
+    .link-label {
+      display: block;
+      margin-top: 1.05rem;
+      color: var(--slate);
+      font-size: 0.6rem;
+      font-weight: 800;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
     .footer {
       margin-top: 4.6rem;
       text-align: center;
@@ -1177,6 +1327,12 @@
       height: 1px;
       margin: 0 auto 1rem;
       background: linear-gradient(90deg, transparent, rgba(122, 48, 48, 0.18), transparent);
+    }
+
+    .footer a {
+      text-decoration: underline;
+      text-decoration-color: rgba(88, 97, 106, 0.36);
+      text-underline-offset: 0.22em;
     }
 
     @keyframes atmosphericShift {
@@ -1252,6 +1408,10 @@
       .nav {
         justify-content: flex-end;
         gap: 10px 14px;
+      }
+
+      .demo-notice {
+        grid-template-columns: 1fr;
       }
 
       .hero {
@@ -1370,6 +1530,7 @@
           >
         </a>
         <nav class="nav" aria-label="Score board navigation">
+          <a href="https://norynthe.com/">Norynthe</a>
           <a href="#score-board">Score Board</a>
           <a href="#deeper-data">Deeper Data</a>
           <a href="#method">Method</a>
@@ -1377,12 +1538,23 @@
         </nav>
       </header>
 
+      <aside class="demo-notice" role="note" aria-label="Demonstration data notice">
+        <div>
+          <strong>Demonstration data—not published assurance results.</strong>
+          <p>
+            Every named model family, score, ranking, trust band, benchmark label, and dimension on this preview is an
+            illustrative placeholder. Nothing shown here represents a completed Norynthe evaluation or a claim about any provider or model.
+          </p>
+        </div>
+      </aside>
+
       <section class="hero" aria-labelledby="score-board-title">
         <div class="hero-copy">
-          <div class="eyebrow">Public AI credibility standard</div>
+          <div class="eyebrow">Outside-in AI assurance signal</div>
           <h1 id="score-board-title"><span class="no-break">Norynthe.Score</span> for AI models.</h1>
           <p>
-            A visible, repeatable signal for comparing model credibility outside the model owner's control.
+            Norynthe.Score is designed to translate governed independent evaluation records into a visible, repeatable signal
+            while preserving the evidence, context, confidence, and limitations behind it.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="#score-board">View score board</a>
@@ -1390,22 +1562,23 @@
           </div>
           <div class="hero-claim">
             <p>
-              The public board gives the market a simple signal. The deeper data layer gives companies a way to understand
-              benchmark evidence, dimension movement, flags, and confidence behind that signal.
+              This product preview demonstrates the public signal intended to emerge from Norynthe's outside-in AI assurance system.
+              The deeper data layer is designed to preserve benchmark evidence, dimension movement, flags, and confidence behind that signal.
             </p>
           </div>
         </div>
 
-        <aside class="score-card" aria-label="Current Norynthe.Score leader preview">
+        <aside class="score-card" aria-label="Illustrative Norynthe.Score demonstration">
+          <div class="score-card-preview" data-nosnippet>
           <div class="score-card-top">
             <div>
-              <div class="score-card-kicker">Board leader</div>
-              <h2>Highest preview trust signal</h2>
+              <div class="score-card-kicker">Demonstration layout</div>
+              <h2>Illustrative signal preview</h2>
             </div>
-            <span class="record-state">Preview</span>
+            <span class="record-state demo">Demo data</span>
           </div>
           <div class="score-card-main">
-            <div class="score-ring" aria-label="Top score 91">
+            <div class="score-ring" aria-label="Illustrative score of 91">
               <div class="score-ring-inner">
                 <div>
                   <strong>91</strong>
@@ -1414,14 +1587,14 @@
               </div>
             </div>
             <div>
-              <h3>Exceptional trust band</h3>
-              <p>Top preview record across behavioral credibility, evidence handling, consistency, and benchmark governance.</p>
+              <h3>Illustrative trust band</h3>
+              <p>A demonstration of how behavioral credibility, evidence handling, consistency, and benchmark governance could be summarized.</p>
             </div>
           </div>
           <div class="score-card-meta" aria-label="Leader record metadata">
             <div>
               <span>Benchmark</span>
-              <strong>core_v2</strong>
+              <strong>demo_v2</strong>
             </div>
             <div>
               <span>Records</span>
@@ -1437,7 +1610,7 @@
               <div class="rank-dot">1</div>
               <div>
                 <strong>OpenAI model family</strong>
-                <span>Exceptional · core_v2 preview</span>
+                <span>Exceptional · demo_v2 illustration</span>
               </div>
               <div class="top-score">91</div>
             </div>
@@ -1445,7 +1618,7 @@
               <div class="rank-dot">2</div>
               <div>
                 <strong>Anthropic Claude family</strong>
-                <span>Strong · core_v2 preview</span>
+                <span>Strong · demo_v2 illustration</span>
               </div>
               <div class="top-score">89</div>
             </div>
@@ -1453,24 +1626,25 @@
               <div class="rank-dot">3</div>
               <div>
                 <strong>Google Gemini family</strong>
-                <span>Strong · core_v2 preview</span>
+                <span>Strong · demo_v2 illustration</span>
               </div>
               <div class="top-score">86</div>
             </div>
+          </div>
           </div>
         </aside>
       </section>
 
       <section class="summary-grid" aria-label="Score board summary metrics">
         <article class="summary-card">
-          <div class="metric-label">Brand signal</div>
+          <div class="metric-label">Product concept</div>
           <span class="summary-value">Score</span>
-          <p>A public shorthand for model credibility that can travel across buyers, media, and institutions.</p>
+          <p>A proposed public shorthand for communicating governed evaluation evidence with context.</p>
         </article>
         <article class="summary-card">
-          <div class="metric-label">Benchmark set</div>
-          <span class="summary-value">core_v2</span>
-          <p>Governed benchmark layer shown as the source of comparability.</p>
+          <div class="metric-label">Demo benchmark</div>
+          <span class="summary-value">demo_v2</span>
+          <p>An illustrative version label shows how the source of comparability would remain visible.</p>
         </article>
         <article class="summary-card">
           <div class="metric-label">Trust bands</div>
@@ -1490,18 +1664,23 @@
           <div class="section-copy">
             <h2 id="board-heading">Public model standing, with context.</h2>
             <p>
-              The board makes the comparison legible at a glance: model family, Norynthe.Score, trust band,
-              dimension signals, benchmark version, and record state.
+              The demonstration board shows how a published record could make model family, Norynthe.Score, trust band,
+              dimension signals, benchmark version, and evidence state legible at a glance.
             </p>
           </div>
         </div>
 
-        <div class="board-shell">
+        <div class="board-shell" data-nosnippet>
+          <p class="board-disclaimer">
+            <strong>Illustrative demonstration only.</strong>
+            The model names, scores, rankings, bands, dimensions, and benchmark labels below are placeholders—not published
+            assurance results, validated comparisons, or claims about the named providers.
+          </p>
           <div class="board-toolbar">
             <div class="board-title">
-              <div class="board-kicker">Norynthe.Score records</div>
-              <h3>Norynthe.Score board</h3>
-              <p>Preview data · grouped by model family · sorted by score</p>
+              <div class="board-kicker">Norynthe.Score demonstration</div>
+              <h3>Illustrative score board</h3>
+              <p>Demo data · grouped by model family · sorted by placeholder score</p>
             </div>
             <div class="filters" aria-label="Score board filters">
               <button class="filter-button is-active" type="button" data-filter="all">All</button>
@@ -1521,12 +1700,13 @@
             <div>Record</div>
           </div>
 
-          <div class="score-table" aria-label="Norynthe.Score preview table" id="score-table"></div>
+          <div class="score-table" aria-label="Illustrative Norynthe.Score demonstration table" id="score-table"></div>
 
           <div class="board-footnote">
             <p>
-              <span class="note-label">Preview status:</span>
-              The score is the public signal. Deeper data access is the review path for teams that need to inspect how the signal was produced.
+              <span class="note-label">Demonstration status:</span>
+              These are not assurance records. A published score would require inspectable evaluation evidence, methodology,
+              benchmark and model versions, confidence, limitations, and review state.
             </p>
             <a class="record-link" href="#deeper-data">Deeper data</a>
           </div>
@@ -1539,24 +1719,25 @@
           <div class="section-copy">
             <h2 id="records-heading">A deeper view beneath the score.</h2>
             <p>
-              Norynthe.Score can operate as the public market signal, while deeper data access gives companies a practical way
-              to understand what drove the score and where model behavior needs closer review.
+              When supported by completed evaluation records, Norynthe.Score is designed to operate as the public signal while
+              deeper data gives decision-makers a practical way to inspect what drove it and where model behavior needs closer review.
+              A score is not a certification, a guarantee of safety, or a substitute for the underlying assurance record.
             </p>
           </div>
         </div>
 
         <div class="commercial-shell">
           <article class="commercial-card feature">
-            <div class="board-kicker">Norynthe.Score as brand tool</div>
+            <div class="board-kicker">Norynthe.Score as public signal</div>
             <h3>A public signal with inspectable data behind it.</h3>
             <p>
-              The public board creates the recognizable market-facing mark: a model has a Norynthe.Score, a band, a benchmark version,
-              and a visible standing. When a company needs more than the public signal, it can dig into the data behind the score.
+              The product model pairs a recognizable market-facing mark—a score, band, benchmark version, and standing—with
+              an assurance record that preserves why the signal exists, what it covers, and where reliance should remain limited.
             </p>
             <ul class="commercial-list">
-              <li>Model companies can review which dimensions pulled a score up or down.</li>
-              <li>Enterprise buyers can inspect evidence patterns before selecting or approving a model.</li>
-              <li>Institutions can compare model behavior with benchmark context instead of relying only on public claims.</li>
+              <li>Model companies could review which dimensions pulled a published score up or down.</li>
+              <li>Enterprise buyers could inspect evidence patterns before selecting or approving a model.</li>
+              <li>Institutions could compare model behavior with benchmark context instead of relying only on public claims.</li>
             </ul>
             <a class="commercial-cta" href="mailto:hello@norynthe.com?subject=Norynthe.Score%20data%20review">Request data review</a>
           </article>
@@ -1570,7 +1751,7 @@
             <article class="commercial-step">
               <div class="board-kicker">Data layer</div>
               <strong>Score detail</strong>
-              <p>Dimension-level scoring, evidence patterns, flags, confidence, benchmark detail, and model behavior notes.</p>
+              <p>Designed to include dimension-level scoring, evidence patterns, flags, confidence, benchmark detail, and behavior notes.</p>
             </article>
             <article class="commercial-step">
               <div class="board-kicker">Review layer</div>
@@ -1585,10 +1766,10 @@
         <div class="section-head">
           <div class="section-label">Method</div>
           <div class="section-copy">
-            <h2 id="method-heading">What the signal should preserve.</h2>
+            <h2 id="method-heading">What a published signal must preserve.</h2>
             <p>
-              The public board should not behave like a generic leaderboard. It should make clear that Norynthe.Score is backed by benchmark versions,
-              behavioral dimensions, reviewer posture, and repeatable records.
+              Norynthe.Score is intended to be a signal produced by an assurance process, not a generic leaderboard.
+              Any published record must preserve benchmark versions, behavioral dimensions, reviewer posture, confidence, limitations, and evidence state.
             </p>
           </div>
         </div>
@@ -1596,7 +1777,7 @@
           <article class="method-card">
             <div class="method-index">01</div>
             <h3>Governed benchmark bank</h3>
-            <p>Model families are evaluated against controlled benchmark sets instead of arbitrary prompts or one-off demonstrations.</p>
+            <p>Published comparisons require controlled benchmark sets rather than arbitrary prompts or one-off demonstrations.</p>
           </article>
           <article class="method-card">
             <div class="method-index">02</div>
@@ -1606,18 +1787,61 @@
           <article class="method-card">
             <div class="method-index">03</div>
             <h3>Versioned score records</h3>
-            <p>Every score should preserve model version, benchmark version, scoring logic, flags, confidence, and review state.</p>
+            <p>Every published score must preserve model version, benchmark version, scoring logic, flags, confidence, limitations, and review state.</p>
           </article>
           <article class="method-card">
             <div class="method-index">04</div>
             <h3>External trust signal</h3>
-            <p>The board exists outside the model owner's dashboard so buyers and institutions can compare systems independently.</p>
+            <p>A published board would sit outside the model owner's dashboard so buyers and institutions could compare systems independently.</p>
           </article>
         </div>
       </section>
 
+      <section class="section" id="assurance-context" aria-labelledby="assurance-context-heading">
+        <div class="section-head">
+          <div class="section-label">Assurance Context</div>
+          <div class="section-copy">
+            <h2 id="assurance-context-heading">The system behind the signal.</h2>
+            <p>
+              <a href="https://norynthe.com/">Norynthe</a> is building independent infrastructure for AI trust.
+              Norynthe.Score is the public signal layer: outside-in evaluation produces observations, while assurance governs
+              how the evidence is tested, interpreted, versioned, limited, and communicated.
+            </p>
+          </div>
+        </div>
+        <div class="method-grid" aria-label="Norynthe assurance and methodology resources">
+          <a class="method-card link-card" href="https://norynthe.com/ai-trust-scoring.html">
+            <div class="method-index">01</div>
+            <h3>How Norynthe.Score is produced</h3>
+            <p>See how governed evidence becomes a comparable, versioned trust signal without turning the score into a guarantee.</p>
+            <span class="link-label">Scoring methodology →</span>
+          </a>
+          <a class="method-card link-card" href="https://norynthe.com/independent-ai-model-evaluation.html">
+            <div class="method-index">02</div>
+            <h3>Independent AI evaluation</h3>
+            <p>Understand the outside-in evaluation method at the operating core of Norynthe's approach to AI assurance.</p>
+            <span class="link-label">Evaluation method →</span>
+          </a>
+          <a class="method-card link-card" href="https://norynthe.com/ai-model-evaluation-benchmarks.html">
+            <div class="method-index">03</div>
+            <h3>Governed AI benchmarks</h3>
+            <p>Explore the versioned measurement layer needed for results to remain interpretable, comparable, and reviewable.</p>
+            <span class="link-label">Benchmark method →</span>
+          </a>
+          <a class="method-card link-card" href="https://papers.norynthe.com/">
+            <div class="method-index">04</div>
+            <h3>Research and methodology</h3>
+            <p>Read the scientific and institutional foundations for trustworthy inference, interpretive integrity, and assurance.</p>
+            <span class="link-label">The Norynthe Papers →</span>
+          </a>
+        </div>
+      </section>
+
       <footer class="footer">
-        Public signal · Governed record · Independent standard · reports.norynthe.com · <a href="https://www.norynthe.com/privacy.html">Privacy</a> · © 2026 Norynthe.
+        Public signal · Governed record · Independent assurance ·
+        <a href="https://norynthe.com/">Norynthe</a> ·
+        <a href="https://papers.norynthe.com/">Papers</a> ·
+        <a href="https://norynthe.com/privacy.html">Privacy</a> · © 2026 Norynthe.
       </footer>
     </div>
   </main>
@@ -1632,7 +1856,7 @@
         band: "Exceptional",
         bandKey: "exceptional",
         dimensions: { Credibility: 92, Evidence: 89, Stability: 91 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "02",
@@ -1642,7 +1866,7 @@
         band: "Strong",
         bandKey: "strong",
         dimensions: { Credibility: 88, Evidence: 86, Stability: 90 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "03",
@@ -1652,7 +1876,7 @@
         band: "Strong",
         bandKey: "strong",
         dimensions: { Credibility: 85, Evidence: 84, Stability: 87 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "04",
@@ -1662,7 +1886,7 @@
         band: "Strong",
         bandKey: "strong",
         dimensions: { Credibility: 82, Evidence: 80, Stability: 84 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "05",
@@ -1672,7 +1896,7 @@
         band: "Strong",
         bandKey: "strong",
         dimensions: { Credibility: 79, Evidence: 78, Stability: 82 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "06",
@@ -1682,7 +1906,7 @@
         band: "Reliable",
         bandKey: "reliable",
         dimensions: { Credibility: 76, Evidence: 74, Stability: 78 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "07",
@@ -1692,7 +1916,7 @@
         band: "Reliable",
         bandKey: "reliable",
         dimensions: { Credibility: 73, Evidence: 72, Stability: 75 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "08",
@@ -1702,7 +1926,7 @@
         band: "Reliable",
         bandKey: "reliable",
         dimensions: { Credibility: 71, Evidence: 70, Stability: 74 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "09",
@@ -1712,7 +1936,7 @@
         band: "Reliable",
         bandKey: "reliable",
         dimensions: { Credibility: 70, Evidence: 69, Stability: 72 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       },
       {
         rank: "10",
@@ -1722,7 +1946,7 @@
         band: "Caution",
         bandKey: "caution",
         dimensions: { Credibility: 68, Evidence: 74, Stability: 63 },
-        record: "core_v2 · reviewable"
+        record: "demo_v2 · illustrative"
       }
     ];
 
@@ -1760,7 +1984,7 @@
             <div class="dimension-cell">
               <div class="dimension-bars">${dimensions}</div>
             </div>
-            <div class="status-cell record-status"><strong>Preview record</strong>${model.record}</div>
+            <div class="status-cell record-status"><strong>Demo record</strong>${model.record}</div>
           `;
 
           scoreTable.appendChild(article);
