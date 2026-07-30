@@ -1,5 +1,6 @@
 (function () {
-  const GA4_MEASUREMENT_ID = "G-570981B382";
+  const GA4_MEASUREMENT_ID = "G-H9T9WHCR5Y";
+  const EVENT_CATEGORY = "Norynthe Public Site";
   const OWNER_MODE_KEY = "norynthe_pulse_owner_mode_v1";
   const OWNER_MODE_COOKIE = "norynthe_pulse_owner_mode";
   const OWNER_MODE_ENABLE_VALUES = ["1", "true", "yes", "on", "enable", "enabled"];
@@ -32,13 +33,21 @@
 
   window.gtag("js", new Date());
   window.gtag("config", GA4_MEASUREMENT_ID, {
+    content_type: contentType(),
     page_title: title,
-    page_path: window.location.pathname + window.location.search + window.location.hash
+    page_path: window.location.pathname + window.location.search,
+    cookie_domain: "auto",
+    page_name: pageName(),
+    site_area: siteArea()
   });
+
+  function cleanText(value) {
+    return (value || "").replace(/\s+/g, " ").trim().slice(0, 96);
+  }
 
   function applyOwnerModeCommand() {
     const params = new URLSearchParams(window.location.search);
-    const value = String(params.get("pulse_owner") || "").replace(/\s+/g, " ").trim().toLowerCase();
+    const value = cleanText(params.get("pulse_owner")).toLowerCase();
     if (!OWNER_MODE_ENABLE_VALUES.includes(value) && !OWNER_MODE_DISABLE_VALUES.includes(value)) return false;
 
     const enabled = OWNER_MODE_ENABLE_VALUES.includes(value);
@@ -80,4 +89,80 @@
       return part.trim() === OWNER_MODE_COOKIE + "=1";
     });
   }
+
+  function pageName() {
+    return document.body.dataset.analyticsPage || cleanText(document.title.split("|")[0]) || "Norynthe.Score";
+  }
+
+  function siteArea() {
+    return document.body.dataset.analyticsSite || "Reports";
+  }
+
+  function contentType() {
+    return document.body.dataset.analyticsContentType || "signal_preview";
+  }
+
+  function linkRole(link) {
+    const explicitRole = cleanText(link.dataset.analyticsRole);
+    if (explicitRole) return explicitRole;
+    if (link.closest("nav")) return "navigation";
+    if (link.closest("footer")) return "footer";
+    return "inline";
+  }
+
+  function track(eventName, params) {
+    if (typeof window.gtag !== "function") return;
+
+    window.gtag("event", eventName, Object.assign({
+      event_category: EVENT_CATEGORY,
+      site_area: siteArea(),
+      page_name: pageName(),
+      content_type: contentType(),
+      transport_type: "beacon"
+    }, params));
+  }
+
+  document.addEventListener("click", function (event) {
+    const filterButton = event.target.closest("[data-filter]");
+    if (filterButton) {
+      const filterName = cleanText(filterButton.dataset.filter) || "all";
+      const visibleResultCount = filterName === "all"
+        ? document.querySelectorAll("#score-table .score-row").length
+        : document.querySelectorAll('#score-table .score-row[data-band="' + filterName + '"]').length;
+
+      track("score_filter_selected", {
+        filter_name: filterName,
+        visible_result_count: visibleResultCount
+      });
+      return;
+    }
+
+    const link = event.target.closest("a[href]");
+    if (!link) return;
+
+    const href = link.getAttribute("href") || "";
+    const role = linkRole(link);
+    const linkText = cleanText(link.textContent || link.getAttribute("aria-label"));
+
+    if (href.startsWith("mailto:")) {
+      track("contact_clicked", {
+        link_role: role,
+        material: role === "data_review" ? "Data review" : "Contact"
+      });
+      return;
+    }
+
+    if (href.charAt(0) === "#") {
+      track("page_section_opened", {
+        link_role: role,
+        material: cleanText(href.replace("#", "")) || "Page section"
+      });
+      return;
+    }
+
+    track("site_link_clicked", {
+      link_role: role,
+      material: linkText || "Site link"
+    });
+  });
 })();
